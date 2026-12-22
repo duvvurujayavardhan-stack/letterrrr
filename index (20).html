@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My letter to Mi Amor Ammu</title>
+<meta name="description" content="A love letter for Ammu.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Caveat:wght@500;700&family=Quicksand:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light;--ink:#5a3a48;--rose:#ff6f9c;--rose2:#ff9fbd;--blush:#ffc4d6;--cream:#fffdf8;--line:#f3dfe5;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+html,body{margin:0}
+body{min-height:100vh;color:var(--ink);font-family:Quicksand,system-ui,sans-serif;overflow-x:hidden;
+  background:radial-gradient(60% 40% at 15% 8%,#ffd9e6 0,transparent 70%),radial-gradient(55% 40% at 90% 30%,#ffe6d6 0,transparent 70%),linear-gradient(#fff1f5,#fff8f2 60%,#ffeef3)}
+main{position:relative;z-index:1;max-width:620px;margin:0 auto;padding:34px 18px 70px;display:flex;flex-direction:column;align-items:center}
+h1{font-family:"Dancing Script",cursive;font-weight:700;font-size:clamp(2.3rem,10vw,3.4rem);line-height:1.1;text-align:center;margin:8px 0 6px;color:var(--rose);text-wrap:balance;text-shadow:0 2px 0 #fff;animation:pop 1.2s cubic-bezier(.2,1.4,.4,1) both}
+.tag{margin:0 0 26px;font-size:.95rem;color:#a77f8e;text-align:center}
+@keyframes pop{from{opacity:0;transform:scale(.8) translateY(10px)}to{opacity:1;transform:none}}
+
+/* envelope */
+.env{position:relative;width:min(320px,84vw);aspect-ratio:3/2;border:0;background:none;padding:0;cursor:pointer;perspective:900px;margin-top:34px;-webkit-tap-highlight-color:transparent;animation:bob 3s ease-in-out infinite}
+.env.open{animation:none;cursor:default}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-1deg)}}
+.env>*{position:absolute;display:block}
+.env .back{inset:0;background:#f78fb0;border-radius:12px;box-shadow:0 14px 26px -10px rgba(214,80,125,.45)}
+.env .peek{left:7%;right:7%;top:36%;bottom:10%;background:var(--cream);border-radius:6px;transition:transform .9s .35s cubic-bezier(.3,1.2,.4,1);z-index:1;
+  background-image:repeating-linear-gradient(transparent 0 15px,var(--line) 15px 16px)}
+.env.open .peek{transform:translateY(-85%)}
+.env .front{inset:0;z-index:2;border-radius:12px;background:linear-gradient(#ffc4d6,#ffb3ca);clip-path:polygon(0 100%,0 16%,50% 64%,100% 16%,100% 100%)}
+.env .flap{left:0;right:0;top:0;height:64%;z-index:3;background:linear-gradient(#ff9fbd,#ff86ab);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease,opacity .5s .3s,z-index 0s .4s;border-radius:12px 12px 0 0}
+.env.open .flap{transform:rotateX(100deg);opacity:0;z-index:0}
+.seal{position:absolute;left:50%;top:60%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:#e5365f;color:#fff;display:grid;place-items:center;font-size:1.2rem;z-index:4;box-shadow:0 3px 8px rgba(150,20,60,.4);transition:opacity .3s}
+.env.open .seal{opacity:0}
+.hint{font-family:Caveat,cursive;font-size:1.5rem;color:var(--rose);margin:16px 0 0;transition:opacity .4s}
+.env.open+.hint{opacity:0;height:0;margin:0;overflow:hidden}
+
+/* letter */
+.letter{position:relative;width:100%;margin-top:26px;background-color:var(--cream);border-radius:6px 6px 18px 18px;padding:34px 24px 40px 54px;
+  box-shadow:0 22px 40px -22px rgba(190,70,110,.5),0 0 0 1px #f6dde5;
+  background-image:linear-gradient(90deg,transparent 40px,#ffb3c8 40px,#ffb3c8 42px,transparent 42px),repeating-linear-gradient(var(--cream) 0 33px,var(--line) 33px 34px);
+  background-position:0 0,0 29px;
+  opacity:0;transform:translateY(30px) scale(.98);transition:opacity 1.2s,transform 1.2s;pointer-events:none;visibility:hidden}
+.letter.show{opacity:1;transform:none;pointer-events:auto;visibility:visible}
+.letter::before{content:"";position:absolute;top:-14px;left:50%;width:120px;height:28px;transform:translateX(-50%) rotate(-3deg);background:repeating-linear-gradient(45deg,#ffd1de 0 8px,#ffe3eb 8px 16px);opacity:.92;border-radius:3px}
+.doodle{position:absolute;top:14px;right:14px;font-size:1.5rem;transform:rotate(12deg)}
+.letter h2{font-family:"Dancing Script",cursive;font-size:clamp(1.7rem,7.6vw,2.5rem);line-height:68px;margin:0 0 0;color:var(--rose);position:relative;display:inline-block}
+.letter h2::after{content:"";position:absolute;left:0;right:0;bottom:10px;height:7px;background:radial-gradient(circle at 4px 3.5px,#ffb3c8 2.5px,transparent 3px) 0 0/12px 7px repeat-x;opacity:.9}
+.letter p{font-family:Caveat,cursive;font-weight:500;font-size:1.5rem;line-height:34px;margin:0 0 34px;color:var(--ink);text-wrap:pretty}
+.letter p.lead{font-weight:700;font-size:1.65rem}
+mark{background:linear-gradient(transparent 55%,#ffd3e0 55%);color:inherit;padding:0 2px}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+.sign{margin:0;font-family:Caveat,cursive;font-size:1.55rem;line-height:34px;transform:rotate(-2deg)}
+.by{font-family:"Dancing Script",cursive;font-weight:700;font-size:2.3rem;line-height:68px;color:var(--rose);margin:0;text-align:right;padding-right:6px}
+.by span{display:inline-block;animation:beat 1.4s infinite}
+@keyframes beat{50%{transform:scale(1.25)}}
+
+/* floating hearts */
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.hearts i{position:absolute;bottom:-40px;font-style:normal;color:var(--rose2);opacity:0;animation:rise linear infinite}
+@keyframes rise{10%{opacity:.7}100%{transform:translateY(-110vh) translateX(var(--dx)) rotate(25deg);opacity:0}}
+
+
+button:focus-visible{outline:3px solid var(--rose);outline-offset:6px;border-radius:14px}
+@media (max-width:420px){.letter{padding:30px 16px 34px 46px;background-image:linear-gradient(90deg,transparent 32px,#ffb3c8 32px,#ffb3c8 34px,transparent 34px),repeating-linear-gradient(var(--cream) 0 33px,var(--line) 33px 34px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hearts{display:none}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+<main>
+  <h1>My letter to Mi Amor Ammu</h1>
+  <p class="tag">a little something, just for you 💕</p>
+
+  <button class="env" id="env" type="button" aria-expanded="false" aria-controls="letter" aria-label="Open the love letter">
+    <span class="back"></span><span class="peek"></span><span class="front"></span>
+    <span class="flap"></span><span class="seal">♥</span>
+  </button>
+  <p class="hint" id="hint">tap the envelope to open</p>
+
+  <article class="letter" id="letter" aria-label="Love letter for Ammu">
+    <span class="doodle" aria-hidden="true">🌙</span>
+    <h2>Life is unpredictable</h2>
+    <p class="lead rv">Life is beautiful, my love, because it’s unpredictable.</p>
+    <p class="rv">I saw your eyes when I was not looking for an <mark>ocean of love</mark>. I smelled your scent when I was not searching for love. I met you when I was not looking for love.</p>
+    <p class="rv">You came into my life and now you stay in my heart <mark>forever and ever</mark>, my love.</p>
+    <p class="rv">Now I see your eyes through the <mark>moon</mark> 🌙. Now I smell your scent through <mark>flowers</mark> 🌸. And now I met you through <mark>dreams</mark> ✨.</p>
+    <p class="rv">You came like <mark>rain</mark> 🌧️, touched me completely, and now the sky is clear.</p>
+    <p class="rv">How cruel and beautiful life is, my love.</p>
+    <p class="sign rv">Yours, though never yours.</p>
+    <p class="by rv">By Jaii <span>♥</span></p>
+  </article>
+</main>
+<script>
+const env=document.getElementById("env"),letter=document.getElementById("letter");
+let opened=false;
+function openLetter(){
+  if(opened)return;opened=true;env.classList.add("open");env.setAttribute("aria-expanded","true");
+  setTimeout(()=>{letter.classList.add("show");watch();letter.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})},850);
+}
+env.addEventListener("click",openLetter);
+function watch(){
+  const items=[...document.querySelectorAll(".rv")];
+  if(!("IntersectionObserver" in window)){items.forEach(e=>e.classList.add("in"));return}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.25});
+  items.forEach(e=>io.observe(e));
+}
+// floating hearts
+const hs=document.getElementById("hearts"),em=["♥","♡","💗","🌸","✿"];
+for(let i=0;i<16;i++){const h=document.createElement("i");h.textContent=em[i%em.length];
+  h.style.left=Math.random()*100+"%";h.style.fontSize=(14+Math.random()*20)+"px";
+  h.style.animationDuration=(9+Math.random()*10)+"s";h.style.animationDelay=(-Math.random()*16)+"s";h.style.setProperty("--dx",(Math.random()*80-40)+"px");hs.appendChild(h)}
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){env.classList.add("open");letter.classList.add("show");document.querySelectorAll(".rv").forEach(e=>e.classList.add("in"));document.getElementById("hint").style.display="none"}
+
+</script>
+</body>
+</html>
